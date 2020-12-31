@@ -3,9 +3,10 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
 **DragonRuby Links**
 * [Itch.io (DragonRuby GTK)](https://dragonruby.itch.io/dragonruby-gtk)
 * [Heroku (DragonRuby Pro)](https://dragonruby.herokuapp.com/)
+* [Discord](http://discord.dragonruby.org/)
+* [Docs](http://docs.dragonruby.org/)
 * [Newsletter](https://dragonrubydispatch.com/)
 * [Online Tutorials](https://wndx.school/p/dragon-ruby-game-toolkit-tutorial)
-* [Discord](http://discord.dragonruby.org/)
 
 **Games**
 * [Games made with DragonRuby GTK](https://itch.io/games/made-with-dragonruby-gtk)
