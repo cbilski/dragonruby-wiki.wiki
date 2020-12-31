@@ -7,10 +7,10 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
 * [Online Tutorials](https://wndx.school/p/dragon-ruby-game-toolkit-tutorial)
 * [Discord](http://discord.dragonruby.org/)
 
-Games
+**Games**
 * [Games made with DragonRuby GTK](https://itch.io/games/made-with-dragonruby-gtk)
 
-Repositories of Note:
+**Repositories of Note**
 * Official DragonRuby:
   * [DragonRuby Game Toolkit](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib) (Open Sourced Parts)
 * Open Source Repositories of note:
