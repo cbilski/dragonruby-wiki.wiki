@@ -1,1 +1,18 @@
-Welcome to the dragonruby-wiki wiki!  This is a place for notes and other reference to be referred to later.
+Welcome to the dragonruby-wiki wiki!  This is a place for community notes for folks using the dragonruby game toolkit.
+
+**DragonRuby Links**
+* [Itch.io (DragonRuby GTK)](https://dragonruby.itch.io/dragonruby-gtk)
+* [Heroku (DragonRuby Pro)](https://dragonruby.herokuapp.com/)
+* [Newsletter](https://dragonrubydispatch.com/)
+* [Online Tutorials](https://wndx.school/p/dragon-ruby-game-toolkit-tutorial)
+* [Discord](http://discord.dragonruby.org/)
+
+Games
+* [Games made with DragonRuby GTK](https://itch.io/games/made-with-dragonruby-gtk)
+
+Repositories of Note:
+* Official DragonRuby:
+  * [DragonRuby Game Toolkit](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib) (Open Sourced Parts)
+* Open Source Repositories of note:
+  * [Zif](https://github.com/danhealy/dragonruby-zif) - A Drop-in Framework for DragonRuby GTK.
+  * [Draco](https://github.com/guitsaru/draco/) - Draco is an Entity Component System for DragonRuby GTK.
