@@ -21,5 +21,6 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
   * [HIRO-R-B's DragonRuby Creations](https://github.com/HIRO-R-B/DragonRuby)
 
 **Wiki Pages**
-* [[HOWTOs]]
 * [[Code Snippets]]
+* [[HOWTOs]]
+
