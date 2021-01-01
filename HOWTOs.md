@@ -1,6 +1,6 @@
 This page discusses simple How-to questions.
 
-## Generate DragonRuby Docs
+## Generate the DragonRuby Documentation set
 
 	require "app/dragonruby-game-toolkit-contrib/dragon/docs.rb"
 	require "app/dragonruby-game-toolkit-contrib/dragon/kernel_docs.rb"
