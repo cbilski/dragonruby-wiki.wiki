@@ -22,6 +22,7 @@ This is strictly community generated - _**nothing**_ here is official!
 * Other User Repositories
   * [HIRO-R-B's DragonRuby Creations](https://github.com/HIRO-R-B/DragonRuby)
   * [Kenneth | CANICVS's DragonRuby Projects](https://github.com/quietsamurai98?tab=repositories)
+  * [Oeloeloel's DragonRuby Projects](https://github.com/oeloeloel?tab=repositories)
 
 **Wiki Pages**
 * [[Code Snippets]]
