@@ -12,9 +12,9 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
 * [Games made with DragonRuby GTK](https://itch.io/games/made-with-dragonruby-gtk)
 
 **Repositories of Note**
-* Official DragonRuby:
+* Official DragonRuby
   * [DragonRuby Game Toolkit](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib) (Open Sourced Parts)
-* Open Source Repositories of note:
+* Open Source Repositories of note
   * [Zif](https://github.com/danhealy/dragonruby-zif) - A Drop-in Framework for DragonRuby GTK.
   * [Draco](https://github.com/guitsaru/draco/) - Draco is an Entity Component System for DragonRuby GTK.
 * Other User Repositories
