@@ -19,6 +19,7 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
   * [Draco](https://github.com/guitsaru/draco/) - Draco is an Entity Component System for DragonRuby GTK.
 * Other User Repositories
   * [HIRO-R-B's DragonRuby Creations](https://github.com/HIRO-R-B/DragonRuby)
+  * [Kenneth | CANICVS's Excellent DragonRuby Samples](https://github.com/quietsamurai98?tab=repositories)
 
 **Wiki Pages**
 * [[Code Snippets]]
