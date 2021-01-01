@@ -20,9 +20,9 @@ This is strictly community generated - _**nothing**_ here is official!
   * [Zif](https://github.com/danhealy/dragonruby-zif) - A Drop-in Framework for DragonRuby GTK.
   * [Draco](https://github.com/guitsaru/draco/) - Draco is an Entity Component System for DragonRuby GTK.
 * Other User Repositories
+  * [Grotesk's DragonRuby Projects](https://github.com/oeloeloel?tab=repositories)
   * [HIRO-R-B's DragonRuby Creations](https://github.com/HIRO-R-B/DragonRuby)
   * [Kenneth | CANICVS's DragonRuby Projects](https://github.com/quietsamurai98?tab=repositories)
-  * [Oeloeloel's DragonRuby Projects](https://github.com/oeloeloel?tab=repositories)
 
 **Wiki Pages**
 * [[Code Snippets]]
