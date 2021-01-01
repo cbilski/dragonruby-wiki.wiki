@@ -17,6 +17,8 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
 * Open Source Repositories of note:
   * [Zif](https://github.com/danhealy/dragonruby-zif) - A Drop-in Framework for DragonRuby GTK.
   * [Draco](https://github.com/guitsaru/draco/) - Draco is an Entity Component System for DragonRuby GTK.
+* Other User Repositories
+  * [HIRO-R-B's DragonRuby Creations](https://github.com/HIRO-R-B/DragonRuby)
 
 **Wiki Pages**
 * [[HOWTOs]]
