@@ -9,3 +9,18 @@ This page discusses simple How-to questions.
 ## Open a browser
 
 `$gtk.openurl`
+
+## Suppress the low framerate message
+
+I put args.gtk.log_level = :off in my tick method but I still get the annoying low framerate message, anyone know how to actually turn it off? (https://discord.com/channels/608064116111966245/608064116984250379/792881804495290388)
+
+	module GTK
+	  class Runtime
+		module Framerate
+		  def check_framerate
+			# noop
+		  end
+		end
+	  end
+	end
+
