@@ -22,3 +22,4 @@ Welcome to the dragonruby-wiki wiki!  This is a place for community notes for fo
 
 **Wiki Pages**
 * [[HOWTOs]]
+* [[Code Snippets]]
