@@ -38,3 +38,11 @@ https://discord.com/channels/608064116111966245/686226699653742650/7519541507069
 		@pos = 0
 	  end
 	end
+
+## Project Sprites onto an arbitrary grid
+https://discord.com/channels/608064116111966245/674410581326823446/794777799638515723
+
+	args.layout.rect(row:, col:, w:, h:) # returns a rect (layout has 12 rows and 24 columns... floats can be used)
+
+	args.outputs.sprites << args.layout.rect(row: 0 col: 0, w: 1, h: 1).merge(path: 'sprites/button.png)
+
