@@ -1,4 +1,4 @@
-## Dialog-Style Text 
+### Dialog-Style Text 
 
 https://discord.com/channels/608064116111966245/686226699653742650/751954150706905168 (Adam)
 
@@ -39,7 +39,7 @@ https://discord.com/channels/608064116111966245/686226699653742650/7519541507069
 	  end
 	end
 
-## Project Sprites onto an arbitrary grid
+### Project Sprites onto an arbitrary grid
 https://discord.com/channels/608064116111966245/674410581326823446/794777799638515723
 
 	args.layout.rect(row:, col:, w:, h:) # returns a rect (layout has 12 rows and 24 columns... floats can be used)
