@@ -7,6 +7,7 @@ This is strictly community generated - _**nothing**_ here is official!
 * [DragonRuby Pro](https://dragonruby.herokuapp.com/) (herokuapp.com)
 * [Discord](http://discord.dragonruby.org/)
 * [Docs](http://docs.dragonruby.org/)
+* [Fiddle](http://fiddle.dragonruby.org/)
 * [Newsletter](https://dragonrubydispatch.com/)
 * [Online Tutorials](https://wndx.school/p/dragon-ruby-game-toolkit-tutorial)
 
