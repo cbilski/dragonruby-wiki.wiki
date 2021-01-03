@@ -28,3 +28,6 @@ This is strictly community generated - _**nothing**_ here is official!
 * [[Code Snippets]]
 * [[HOWTOs]]
 
+**Game Programming - General**
+* [Math for Game Programmers: Juicing Your Cameras With Math](https://www.youtube.com/watch?v=tu-Qe66AvtY&ab_channel=GDC)
+
