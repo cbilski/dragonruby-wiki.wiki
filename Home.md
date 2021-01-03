@@ -33,5 +33,6 @@ This is strictly community generated - _**nothing**_ here is official!
 * [[HOWTOs]]
 
 **Game Programming - General**
+* [Essential Mathematics For Aspiring Game Developers](https://www.youtube.com/watch?v=DPfxjQ6sqrc&feature=youtu.be)
 * [Math for Game Programmers: Juicing Your Cameras With Math](https://www.youtube.com/watch?v=tu-Qe66AvtY&ab_channel=GDC)
 
