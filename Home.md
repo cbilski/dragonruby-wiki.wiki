@@ -25,6 +25,7 @@ This is strictly community generated - _**nothing**_ here is official!
   * [DragonRuby Dungeon Generator](https://github.com/sujayvadlakonda/DragonRubyDungeonGenerator)
 * Other User Repositories
   * [Grotesk's DragonRuby Projects](https://github.com/oeloeloel?tab=repositories)
+    * [Particle Explosion Demo](https://oeloeloel.itch.io/particle-explosion-demo) [(Source)](https://github.com/oeloeloel/dragonruby-particle-explosions)
   * [HIRO-R-B's DragonRuby Creations](https://github.com/HIRO-R-B/DragonRuby)
   * [Kenneth | CANICVS's DragonRuby Projects](https://github.com/quietsamurai98?tab=repositories)
 
