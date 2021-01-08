@@ -10,6 +10,10 @@ This page discusses simple How-to questions.
 
 `$gtk.openurl`
 
+## Most lightweight way to call a method every second
+
+`some_method if args.state.tick_count.zmod? 60`
+
 ## Suppress the low framerate message
 
 I put args.gtk.log_level = :off in my tick method but I still get the annoying low framerate message, anyone know how to actually turn it off? (https://discord.com/channels/608064116111966245/608064116984250379/792881804495290388)
