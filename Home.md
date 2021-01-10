@@ -18,8 +18,8 @@ This is strictly community generated - _**nothing**_ here is official!
 * Official DragonRuby
   * [DragonRuby Game Toolkit](https://github.com/DragonRuby/dragonruby-game-toolkit-contrib) (Open Sourced Parts)
 * Open Source Repositories of note
-  * [Zif](https://github.com/danhealy/dragonruby-zif) - A Drop-in Framework for DragonRuby GTK.
   * [Draco](https://github.com/guitsaru/draco/) - Draco is an Entity Component System for DragonRuby GTK.
+  * [Zif](https://github.com/danhealy/dragonruby-zif) - A Drop-in Framework for DragonRuby GTK.
 * Game Programming with DragonRuby
   * [DragonRuby Algorithms](https://github.com/sujayvadlakonda/DragonRubyAlgorithms)
   * [DragonRuby Dungeon Generator](https://github.com/sujayvadlakonda/DragonRubyDungeonGenerator)
