@@ -1,6 +1,6 @@
 ### Check the game load status
 
-$gtk.load_status == :ready
+`$gtk.load_status == :ready`
 
 ### Dialog-Style Text 
 
