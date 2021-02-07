@@ -1,3 +1,7 @@
+### Check the game load status
+
+$gtk.load_status == :ready
+
 ### Dialog-Style Text 
 
 https://discord.com/channels/608064116111966245/686226699653742650/751954150706905168 (Adam)
