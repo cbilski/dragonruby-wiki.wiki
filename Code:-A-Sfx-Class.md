@@ -1,6 +1,7 @@
 A class that can play sound effects for you
 
-'class Sfx
+```ruby
+class Sfx
   def initialize(args)
     @args = args
     @music_mast = 0.5
@@ -79,4 +80,5 @@ A class that can play sound effects for you
       # default? clown horn?
     end
   end
-end'
+end
+```
