@@ -36,5 +36,6 @@ This is strictly community generated - _**nothing**_ here is official!
 
 **Game Programming - General**
 * [Essential Mathematics For Aspiring Game Developers](https://www.youtube.com/watch?v=DPfxjQ6sqrc&feature=youtu.be)
+* [Math for Game Programmers: Fast and Funky 1D Nonlinear Transformations](https://www.youtube.com/watch?v=mr5xkf6zSzk)
 * [Math for Game Programmers: Juicing Your Cameras With Math](https://www.youtube.com/watch?v=tu-Qe66AvtY&ab_channel=GDC)
 
