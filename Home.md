@@ -32,7 +32,7 @@ This is strictly community generated - _**nothing**_ here is official!
 **Wiki Pages**
 * [[Code Snippets]]
 * [[HOWTOs]]
-* [[Code: A Sfx Class]]
+* [Code: A Sfx Class](https://gist.github.com/cbilski/71ad02fa880fba33b2c7d777af3c7594)
 
 **Game Programming - General**
 * [Essential Mathematics For Aspiring Game Developers](https://www.youtube.com/watch?v=DPfxjQ6sqrc&feature=youtu.be)
