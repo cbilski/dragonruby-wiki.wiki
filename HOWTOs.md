@@ -1,5 +1,11 @@
 This page discusses simple How-to questions.
 
+## Record input for playback
+
+1. Open Console.
+2. Type $recording.start (follow on-screen instructions).
+3. Results: https://youtu.be/hTP0CRiRKzw
+
 ## Generate the DragonRuby Documentation set
 
 	require "app/dragonruby-game-toolkit-contrib/dragon/docs.rb"
