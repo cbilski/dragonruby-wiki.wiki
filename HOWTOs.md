@@ -34,3 +34,14 @@ I put args.gtk.log_level = :off in my tick method but I still get the annoying l
 	  end
 	end
 
+OR
+
+	module GTK
+	  class Runtime
+		module Framerate
+		  def framerate_below_threshold?
+			false
+		  end
+		end
+	  end
+	end
