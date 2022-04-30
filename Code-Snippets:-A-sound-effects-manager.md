@@ -1,6 +1,12 @@
 # Code Snippets: A sound effects manager
 
 ```
+def tick(args)
+  #--- do this somewhere in your main game loop ---
+  args.sfx ||= Sfx.new(args)
+  args.sfx.tick(args)
+end
+
 module GTK
   # monkey-patch Args to add game-specific attributes
   class Args
