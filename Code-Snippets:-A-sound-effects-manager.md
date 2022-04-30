@@ -1,5 +1,3 @@
-# Code Snippets: A sound effects manager
-
 ```
 def tick(args)
   #--- do this somewhere in your main game loop ---
