@@ -3,6 +3,12 @@ def tick(args)
   #--- do this somewhere in your main game loop ---
   args.sfx ||= Sfx.new(args)
   args.sfx.tick(args)
+
+  # usage:
+  # args.sfx.play(:splash_1)             # play once
+  # args.sfx.loop(:music_menu_1)         # loop music1
+  # args.sfx.loop_to(:music_1, :music_2) # after :music_1 ends then loop :music_2
+  # args.sfx.loop_to(:music_2, :music_1) # after :music_2 ends then go back to :music_1
 end
 
 module GTK
