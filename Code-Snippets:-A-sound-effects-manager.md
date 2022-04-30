@@ -1,6 +1,14 @@
 # Code Snippets: A sound effects manager
 
 ```
+module GTK
+  # monkey-patch Args to add game-specific attributes
+  class Args
+    # sfx manager
+    attr_accessor :sfx
+  end
+end
+
 class Sfx
   attr_accessor :queued
   attr_accessor :loop_watcher
