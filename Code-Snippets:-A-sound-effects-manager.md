@@ -25,17 +25,6 @@ class Sfx
     @sfx_mast = 0.4
     @loop_watcher = []
 
-    @mech_shoot_index = 0
-    @mech_shoot_max = 2
-
-    @mech_bullet_explode_index = 0
-    @mech_bullet_explode_max = 3
-
-    @mech_impact_index = 0
-    @mech_impact_max = 2
-
-    @heli_engine_low_pitch = 0.72
-
     @queued = []
     @last_played = -5
   end
