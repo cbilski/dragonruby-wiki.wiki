@@ -31,6 +31,7 @@ This is strictly community generated - _**nothing**_ here is official!
 
 **Wiki Pages**
 * [[Code Snippets]]
+* [[Code Snippet - A sound effects manager]]
 * [[HOWTOs]]
 * [Code: A Sfx Class](https://gist.github.com/cbilski/71ad02fa880fba33b2c7d777af3c7594)
 
